@@ -28,7 +28,7 @@
   1. "First commit: Add README template"
   2. "Docs: Update self-introduction and interests"
   3. "Docs: Complete git command definitions"
-- 어려웠던 점: 디렉토리를 이동할 때 오타가 나거나 파일이 채 생성되지 않은 상태에서 git add를 시도하여 fatal 에러를 겪었습니다. CLI 명령어는 글자 하나하나 정확하게 입력해야 정상 작동한다는 점을 배웠고, 에러 메시지를 읽고 원인을 찾아 해결하는 과정을 통해 Git의 작동 원리를 이해하게 되었습니다.
+- 어려웠던 점: 디렉토리를 이동할 때 오타가 나거나 파일이 채 생성되지 않은 상태에서 git add를 시도하여 fatal 에러를 겪었습니다. CLI 명령어는 글자 하나하나 정확하게 입력해야 정상 작동한다는 점을 배웠고, 에러 메시지를 읽고, 원인을 찾아 해결하는 과정을 통해 Git의 작동 원리를 이해하게 되었습니다.
 
 ## PR 실습 기록
 - PR 제목: Docs: Complete CLI practice log on feature/profile
