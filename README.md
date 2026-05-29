@@ -33,5 +33,5 @@
 ## PR 실습 기록
 - PR 제목: Docs: Complete CLI practice log on feature/profile
 - PR 링크: https://github.com/Lee-junmin030102/git-practice
-- PR에서 수정한 내용: feature/profile 브랜치에서 과제 필수 항목인 CLI 실습 기록(사용 명령어 순서, 브랜치명, 커밋 메시지, 어려웠던 점) 내용을 보완하고, 수정했습니다.
+- PR에서 수정한 내용: feature/profile 브랜치에서 과제 필수 항목인 CLI 실습 기록(사용 명령어 순서, 브랜치명, 커밋 메시지, 어려웠던 점) 내용을 보완하고 수정했습니다.
 - Merge 여부: 성공 (main 브랜치로 병합 완료) 
